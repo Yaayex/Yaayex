@@ -106,9 +106,9 @@ An analytics backend for strength training and powerlifting — designed beyond 
 
 ```text
 Client -> Transport (chi) -> Service -> Repository -> PostgreSQL (pgx/v5)
-                               |
-                               +-> Async tonnage workers
-                               +-> Redis cache (leaderboards, hot stats)
+                                |
+                                +-> Async tonnage workers
+                                +-> Redis cache (leaderboards, hot stats)
 ```
 
 **Trade-offs.** Moving tonnage recalculation to background workers keeps write latency predictable, accepting brief eventual consistency between a logged set and its refreshed aggregates. Redis absorbs repeated analytical reads before they hit PostgreSQL.

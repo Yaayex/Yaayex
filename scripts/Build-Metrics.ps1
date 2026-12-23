@@ -196,7 +196,7 @@ function New-TelemetrySvg {
     $svg = New-Object System.Text.StringBuilder
     Add-SvgLine $svg '<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title description">'
     Add-SvgLine $svg ("  <title id=`"title`">{0} &#8212; engineering telemetry</title>" -f (Escape-Xml $User.login))
-    Add-SvgLine $svg ("  <desc id=`"description`">{0} contributions, {1} commits and {2} public repositories during the last 12 months.</desc>" -f $Contributions, $Commits, $PublicRepos)
+    Add-SvgLine $svg ("  <desc id=`"description`">{0} contributions and {1} commits in the last 12 months, across {2} public repositories.</desc>" -f $Contributions, $Commits, $PublicRepos)
     Add-SvgLine $svg "  <defs>"
     Add-SvgLine $svg ("    <linearGradient id=`"canvas`" x1=`"0`" y1=`"0`" x2=`"1`" y2=`"1`"><stop offset=`"0`" stop-color=`"{0}`"/><stop offset=`"0.52`" stop-color=`"{1}`"/><stop offset=`"1`" stop-color=`"{2}`"/></linearGradient>" -f $colors.canvasStart, $colors.canvasMiddle, $colors.canvasEnd)
     Add-SvgLine $svg ("    <radialGradient id=`"ambient`" cx=`"100%`" cy=`"0%`" r=`"78%`"><stop offset=`"0`" stop-color=`"{0}`" stop-opacity=`"0.10`"/><stop offset=`"1`" stop-color=`"{0}`" stop-opacity=`"0`"/></radialGradient>" -f $colors.cyan)
