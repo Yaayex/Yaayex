@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none">
+  <title>Precision interface — backend systems</title>
+  <desc>Layered glass core panel and an eight-node engineering topology in porcelain, steel and a restrained cyan signal.</desc>
+  <style>
+    .rm-static { display: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .rm-motion { display: none; }
+      .rm-static { display: inline; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="canvas-light" x1="40" y1="10" x2="1160" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7F9FA"/>
+      <stop offset="0.55" stop-color="#EDF2F5"/>
+      <stop offset="1" stop-color="#E4EBF0"/>
+    </linearGradient>
+    <linearGradient id="canvas-border-light" x1="70" y1="0" x2="1120" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="0.38" stop-color="#102030" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#102030" stop-opacity="0.035"/>
+    </linearGradient>
+    <linearGradient id="glass-light" x1="150" y1="62" x2="480" y2="296" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.78"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.38"/>
+    </linearGradient>
+    <linearGradient id="glass-back-light" x1="120" y1="48" x2="460" y2="282" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.68"/>
+      <stop offset="1" stop-color="#DCE6EC" stop-opacity="0.38"/>
+    </linearGradient>
+    <linearGradient id="edge-light" x1="130" y1="60" x2="510" y2="290" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="0.48" stop-color="#102030" stop-opacity="0.085"/>
+      <stop offset="1" stop-color="#102030" stop-opacity="0.055"/>
+    </linearGradient>
+    <linearGradient id="top-light-light" x1="120" y1="0" x2="528" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.18" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="0.7" stop-color="#FFFFFF" stop-opacity="0.58"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="steel-light" x1="138" y1="138" x2="226" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#263B4D"/>
+      <stop offset="0.55" stop-color="#53687B"/>
+      <stop offset="1" stop-color="#718799"/>
+    </linearGradient>
+    <linearGradient id="node-glass-light" x1="0" y1="0" x2="48" y2="34" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.88"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.48"/>
+    </linearGradient>
+    <linearGradient id="graph-fade-light" x1="664" y1="60" x2="1144" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.58"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.24"/>
+    </linearGradient>
+    <linearGradient id="thread-light" x1="48" y1="0" x2="1152" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#53687B" stop-opacity="0"/>
+      <stop offset="0.24" stop-color="#53687B" stop-opacity="0.13"/>
+      <stop offset="0.62" stop-color="#167D91" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#53687B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sheen-light" x1="0" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.34" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.52" stop-color="#FFFFFF" stop-opacity="0.8"/>
+      <stop offset="0.68" stop-color="#B8E4EC" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ambient-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(356 174) rotate(90) scale(230 370)">
+      <stop stop-color="#70CCDC" stop-opacity="0.12"/>
+      <stop offset="0.48" stop-color="#A8B6C4" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#E4EBF0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="graph-ambient-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(966 174) rotate(90) scale(176 266)">
+      <stop stop-color="#70CCDC" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#70CCDC" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dot-grid-light" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.65" fill="#53687B" fill-opacity="0.05"/>
+    </pattern>
+    <filter id="panel-shadow-light" filterUnits="userSpaceOnUse" x="20" y="20" width="590" height="310" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+    <filter id="route-glow-light" filterUnits="userSpaceOnUse" x="690" y="80" width="420" height="200" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <clipPath id="main-clip-light">
+      <rect x="92" y="64" width="464" height="232" rx="26"/>
+    </clipPath>
+    <g id="node-light">
+      <rect width="60" height="34" rx="10" fill="url(#node-glass-light)"/>
+      <rect x="0.5" y="0.5" width="59" height="33" rx="9.5" stroke="#102030" stroke-opacity="0.12"/>
+      <path d="M11 1H49" stroke="#FFFFFF" stroke-opacity="0.85" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="360" rx="28" fill="url(#canvas-light)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#dot-grid-light)"/>
+  <ellipse cx="356" cy="174" rx="370" ry="230" fill="url(#ambient-light)"/>
+  <ellipse cx="966" cy="174" rx="266" ry="176" fill="url(#graph-ambient-light)"/>
+
+  <g opacity="0.12" filter="url(#panel-shadow-light)">
+    <rect x="98" y="80" width="452" height="226" rx="27" fill="#102030"/>
+  </g>
+
+  <g transform="rotate(4 319 154)">
+    <rect x="124" y="50" width="390" height="208" rx="24" fill="url(#glass-back-light)"/>
+    <rect x="124.5" y="50.5" width="389" height="207" rx="23.5" stroke="#102030" stroke-opacity="0.075"/>
+    <path d="M149 51H488" stroke="url(#top-light-light)"/>
+    <path d="M157 82H296M157 96H246" stroke="#53687B" stroke-opacity="0.09" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(-4 281 188)">
+    <rect x="68" y="92" width="426" height="192" rx="24" fill="url(#glass-back-light)"/>
+    <rect x="68.5" y="92.5" width="425" height="191" rx="23.5" stroke="#102030" stroke-opacity="0.08"/>
+    <path d="M93 93H469" stroke="url(#top-light-light)"/>
+    <circle cx="104" cy="253" r="2" fill="#53687B" fill-opacity="0.2"/>
+    <path d="M116 253H200" stroke="#53687B" stroke-opacity="0.1" stroke-linecap="round"/>
+  </g>
+
+  <rect x="92" y="64" width="464" height="232" rx="26" fill="#FFFFFF" fill-opacity="0.3"/>
+  <rect x="92" y="64" width="464" height="232" rx="26" fill="url(#glass-light)"/>
+  <rect x="92.5" y="64.5" width="463" height="231" rx="25.5" stroke="url(#edge-light)"/>
+  <path d="M119 65H529" stroke="url(#top-light-light)"/>
+  <path d="M93 91V269" stroke="#FFFFFF" stroke-opacity="0.5" stroke-linecap="round"/>
+
+  <text x="132" y="106" fill="#4D5B68" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.8">CORE / BACKEND SYSTEMS</text>
+  <path d="M140 142L170 172L200 142M170 172V214M200 172L224 214M224 172L200 214" stroke="url(#steel-light)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="226" cy="140" r="2.6" fill="#167D91"/>
+  <circle cx="226" cy="140" r="5.4" stroke="#167D91" stroke-opacity="0.15"/>
+  <text x="276" y="153" fill="#111820" fill-opacity="0.9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="0.25">go · systems · p2p</text>
+  <text x="276" y="181" fill="#6B7885" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1.15">INTERFACE / 01</text>
+  <path d="M276 203H490" stroke="#102030" stroke-opacity="0.08"/>
+  <path d="M276 203H354" stroke="#53687B" stroke-opacity="0.23"/>
+  <path d="M132 244H516" stroke="#102030" stroke-opacity="0.09"/>
+  <circle cx="136" cy="268" r="2" fill="#167D91" fill-opacity="0.85"/>
+  <text x="146" y="271.5" fill="#4D5B68" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.2">API</text>
+  <circle cx="220" cy="268" r="2" fill="#53687B" fill-opacity="0.42"/>
+  <text x="230" y="271.5" fill="#6B7885" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.2">SYNC</text>
+  <circle cx="316" cy="268" r="2" fill="#53687B" fill-opacity="0.42"/>
+  <text x="326" y="271.5" fill="#6B7885" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.2">IO</text>
+  <text x="516" y="271.5" text-anchor="end" fill="#6B7885" fill-opacity="0.92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.1">SCHEMA 01</text>
+
+  <g clip-path="url(#main-clip-light)">
+    <g transform="rotate(-18 324 180)">
+      <g class="rm-motion">
+        <rect x="0" y="-170" width="180" height="700" fill="url(#sheen-light)">
+          <animateTransform attributeName="transform" type="translate" values="-260 0;800 0" dur="16s" calcMode="spline" keyTimes="0;1" keySplines="0.45 0 0.55 1" repeatCount="indefinite"/>
+        </rect>
+      </g>
+      <g class="rm-static" transform="translate(300 0)">
+        <rect x="0" y="-170" width="180" height="700" fill="url(#sheen-light)" opacity="0.55"/>
+      </g>
+    </g>
+  </g>
+
+  <rect x="664" y="60" width="480" height="240" rx="26" fill="url(#graph-fade-light)"/>
+  <rect x="664.5" y="60.5" width="479" height="239" rx="25.5" stroke="#102030" stroke-opacity="0.085"/>
+  <path d="M691 61H1117" stroke="url(#top-light-light)" opacity="0.9"/>
+  <text x="696" y="84" fill="#6B7885" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.8">DISTRIBUTED / TOPOLOGY</text>
+  <text x="1112" y="84" text-anchor="end" fill="#6B7885" fill-opacity="0.88" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" letter-spacing="1.2">NET / 01</text>
+
+  <g stroke="#53687B" stroke-opacity="0.28" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M760 117H810V105H840"/>
+    <path d="M870 122V145H916V168"/>
+    <path d="M1044 119H1000V189H952"/>
+    <path d="M778 235H832V189H880"/>
+    <path d="M916 210V232H882V250"/>
+    <path d="M1050 243H984V189H952"/>
+    <path d="M1004 175H978V189H952"/>
+    <path d="M1074 136V147H1034V158"/>
+    <path d="M1034 192V209H1080V226"/>
+  </g>
+  <g fill="#53687B" fill-opacity="0.38">
+    <circle cx="810" cy="105" r="1.7"/>
+    <circle cx="870" cy="145" r="1.7"/>
+    <circle cx="1000" cy="189" r="1.7"/>
+    <circle cx="832" cy="189" r="1.7"/>
+    <circle cx="916" cy="232" r="1.7"/>
+    <circle cx="984" cy="189" r="1.7"/>
+  </g>
+  <path d="M778 235H832V189H880M952 189H1000V119H1044" stroke="#167D91" stroke-opacity="0.16" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#route-glow-light)"/>
+  <path d="M778 235H832V189H880M952 189H1000V119H1044" stroke="#167D91" stroke-opacity="0.2" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="rm-motion">
+    <path d="M778 235H832V189H880M952 189H1000V119H1044" stroke="#167D91" stroke-opacity="0.8" stroke-width="1.5" stroke-dasharray="4 10" stroke-linecap="round" stroke-linejoin="round">
+      <animate attributeName="stroke-dashoffset" values="0;-140" dur="20s" calcMode="linear" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <path class="rm-static" d="M778 235H832V189H880M952 189H1000V119H1044" stroke="#167D91" stroke-opacity="0.6" stroke-width="1.4" stroke-dasharray="4 10" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <use href="#node-light" x="700" y="100"/>
+  <use href="#node-light" x="840" y="88"/>
+  <use href="#node-light" x="1044" y="102"/>
+  <use href="#node-light" x="714" y="218"/>
+  <use href="#node-light" x="1050" y="226"/>
+  <use href="#node-light" x="1004" y="158"/>
+  <g>
+    <rect x="846" y="250" width="72" height="34" rx="10" fill="url(#node-glass-light)"/>
+    <rect x="846.5" y="250.5" width="71" height="33" rx="9.5" stroke="#102030" stroke-opacity="0.12"/>
+    <path d="M857 251H907" stroke="#FFFFFF" stroke-opacity="0.85" stroke-linecap="round"/>
+  </g>
+  <g>
+    <rect x="880" y="168" width="72" height="42" rx="12" fill="#FFFFFF" fill-opacity="0.62"/>
+    <rect x="880.5" y="168.5" width="71" height="41" rx="11.5" stroke="#167D91" stroke-opacity="0.26"/>
+    <path d="M893 169H939" stroke="#FFFFFF" stroke-opacity="0.85" stroke-linecap="round"/>
+    <circle cx="916" cy="181" r="2" fill="#167D91"/>
+  </g>
+  <g fill="#4D5B68" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" text-anchor="middle">
+    <text x="730" y="121">01</text>
+    <text x="870" y="109">io</text>
+    <text x="1074" y="123">api</text>
+    <text x="744" y="239">sync</text>
+    <text x="1080" y="247">p2p</text>
+    <text x="1034" y="179">net</text>
+    <text x="882" y="271">queue</text>
+  </g>
+  <text x="916" y="199" text-anchor="middle" fill="#111820" fill-opacity="0.82" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="0.8">core</text>
+
+  <path d="M48 323H1152" stroke="url(#thread-light)"/>
+  <rect x="1" y="1" width="1198" height="358" rx="27" stroke="url(#canvas-border-light)"/>
+</svg>

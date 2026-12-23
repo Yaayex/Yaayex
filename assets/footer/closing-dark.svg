@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="88" viewBox="0 0 1200 88" fill="none">
+  <title>Precision interface closing divider</title>
+  <defs>
+    <linearGradient id="footer-canvas-dark" x1="50" y1="0" x2="1150" y2="88" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07090D"/>
+      <stop offset="0.58" stop-color="#0A111B"/>
+      <stop offset="1" stop-color="#102030"/>
+    </linearGradient>
+    <linearGradient id="footer-border-dark" x1="60" y1="0" x2="1120" y2="88" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.2"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="footer-line-left-dark" x1="98" y1="0" x2="468" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A8B6C4" stop-opacity="0"/>
+      <stop offset="0.55" stop-color="#A8B6C4" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#70CCDC" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="footer-line-right-dark" x1="732" y1="0" x2="1152" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#70CCDC" stop-opacity="0.24"/>
+      <stop offset="0.45" stop-color="#A8B6C4" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#A8B6C4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="88" rx="28" fill="url(#footer-canvas-dark)"/>
+  <rect x="1" y="1" width="1198" height="86" rx="27" stroke="url(#footer-border-dark)"/>
+  <path d="M98 43.5H468" stroke="url(#footer-line-left-dark)"/>
+  <path d="M732 43.5H1152" stroke="url(#footer-line-right-dark)"/>
+  <circle cx="48" cy="44" r="2" fill="#74818E"/>
+  <circle cx="62" cy="44" r="2" fill="#A8B6C4" fill-opacity="0.65"/>
+  <circle cx="76" cy="44" r="2" fill="#70CCDC" fill-opacity="0.72"/>
+  <text x="600" y="47.5" text-anchor="middle" fill="#74818E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.35">precision interface · yaayex</text>
+</svg>
